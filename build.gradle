@@ -20,9 +20,11 @@ repositories {
 
 dependencies {
 	implementation 'org.springframework.boot:spring-boot-starter-web'
+	implementation "org.springframework.boot:spring-boot-starter-webflux"
 	developmentOnly 'org.springframework.boot:spring-boot-devtools'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
 	implementation 'com.slack.api:bolt-jakarta-servlet:1.45.3'
+	implementation "io.netty:netty-resolver-dns-native-macos:4.1.112.Final:osx-aarch_64"
 }
 
 tasks.named('test') {
